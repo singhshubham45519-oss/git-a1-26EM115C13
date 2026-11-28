@@ -1,0 +1,5 @@
+2799bb2 Rename menu and remove old prices
+004c21b Add previous menu prices
+8471c79 Add gitignore for private files
+deb95e4 updated menu items and prices
+6d67392 add initial canteen menu
